@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F5F3EE;
+    color: #1E293B;
+  }
+}
+
+.bg-navy {
+  background-color: #293D4D;
+}
+
+.text-navy {
+  color: #293D4D;
+}
+
+.bg-orange-brand {
+  background-color: #F59E0B;
+}
+
+.text-orange-brand {
+  color: #F59E0B;
+}
+
+.bg-beige {
+  background-color: #F5F3EE;
+}
+
+.rounded-custom {
+  border-radius: 14px;
+}
+
+.shadow-custom {
+  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Custom scrollbar for horizontal tabs/cards */
+::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
