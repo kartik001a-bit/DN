@@ -6,8 +6,8 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-[#293D4D] text-white shadow-md border-b border-slate-700/40">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <header className="sticky top-0 z-50 bg-[#032F3C] text-white shadow-md border-b border-slate-700/40">
+      <div className="max-w-20xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         
         {/* Left Menu Links */}
         <nav className="hidden lg:flex items-center gap-6 text-[11px] font-bold tracking-widest uppercase text-slate-100">
